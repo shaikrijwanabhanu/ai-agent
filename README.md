@@ -14,3 +14,5 @@ Python, browser-use web-ui, Playwright, Google Gemini API
 
 ## Credit
 This project is based on https://github.com/browser-use/web-ui
+## Demo
+![Agent demo](demo.gif)
